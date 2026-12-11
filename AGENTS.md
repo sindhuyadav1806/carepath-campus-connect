@@ -28,3 +28,11 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## CampusCare architecture
+- Keep every module as a TanStack file route, with the shared CampusProvider and CampusShell around the root Outlet; this keeps navigation and records connected.
+- The demo is an explicitly labelled isolated sandbox, not production authentication. Verify its opaque HTTP-only cookie against demo_workspaces on the server before accessing any visitor-created rows; demo roles never grant access to actual university accounts.
+- Store each demo concept in its own Cloud table and use campus_demo_action for transactional request updates and notifications; students never receive private notes or other students’ records.
+- Keep AI calls in server execution via the AI Gateway SDK and generated model contracts; browser voice uses speech recognition and synthesis with truthful fallback messaging.
+- Keep support categorization, danger detection and slot validation in src/lib/campus.ts with rule tests; all referral actions require student confirmation and urgent concerns bypass routine queues.
+- Keep all visual colors in semantic design tokens in src/styles.css; use the welcoming blue/lavender campus workspace throughout.
