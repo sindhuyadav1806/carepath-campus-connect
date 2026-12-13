@@ -4,3 +4,5 @@
 - [ ] Appointment booking, staff management and administrator controls.
 - [ ] Safety guidance, accessible mobile layout and verification.
 - [ ] Real account registration and profile storage — awaits profile decision.
+
+- [x] Professional university-portal interface — compact dashboard, navy navigation and clearer tables; desktop and mobile checked.

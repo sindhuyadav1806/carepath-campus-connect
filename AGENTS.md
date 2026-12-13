@@ -35,4 +35,4 @@ use the editor.
 - Store each demo concept in its own Cloud table and use campus_demo_action for transactional request updates and notifications; students never receive private notes or other students’ records.
 - Keep AI calls in server execution via the AI Gateway SDK and generated model contracts; browser voice uses speech recognition and synthesis with truthful fallback messaging.
 - Keep support categorization, danger detection and slot validation in src/lib/campus.ts with rule tests; all referral actions require student confirmation and urgent concerns bypass routine queues.
-- Keep all visual colors in semantic design tokens in src/styles.css; use the welcoming blue/lavender campus workspace throughout.
+- Keep visual colors in semantic tokens in src/styles.css and shared portal styling there; compact navy/blue university presentation stays consistent across student and staff routes without changing workflows.
