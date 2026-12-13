@@ -36,3 +36,5 @@ use the editor.
 - Keep AI calls in server execution via the AI Gateway SDK and generated model contracts; browser voice uses speech recognition and synthesis with truthful fallback messaging.
 - Keep support categorization, danger detection and slot validation in src/lib/campus.ts with rule tests; all referral actions require student confirmation and urgent concerns bypass routine queues.
 - Keep visual colors in semantic tokens in src/styles.css and shared portal styling there; compact navy/blue university presentation stays consistent across student and staff routes without changing workflows.
+
+- Keep the browser speech lifecycle in src/lib/voice-input.ts with injectable engine tests; preserve drafts, revise interim transcripts without duplicates, and detach callbacks on failure or navigation.
